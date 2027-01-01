@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        var dark = false;
+        try {
+          var saved = localStorage.getItem('theme');
+          dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        } catch (e) {}
+        document.documentElement.classList.toggle('dark', dark);
+        document.documentElement.style.backgroundColor = dark ? '#20211F' : '#EAE7E0';
+      })();
+    </script>
+    <title>Rofiyat Taiwo Rasheed, Founder and Product Designer</title>
+    <meta name="description" content="I refuse to let my circumstances decide whether I can build. The story of Rofiyat Taiwo Rasheed, a self-taught product designer creating Suna with her phone." />
+    <meta name="author" content="Rofiyat Taiwo Rasheed" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#EAE7E0" />
+    <meta property="og:title" content="Rofiyat Taiwo Rasheed, Founder and Product Designer" />
+    <meta property="og:description" content="I refuse to let my circumstances decide whether I can build. So I started anyway." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Rofiyat Taiwo Rasheed" />
+    <meta property="og:locale" content="en" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Rofiyat Taiwo Rasheed, Founder and Product Designer" />
+    <meta name="twitter:description" content="I refuse to let my circumstances decide whether I can build. So I started anyway." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/assets/index-COcradQk.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DqBSTdRZ.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
